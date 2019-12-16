@@ -5,7 +5,7 @@ Mirth is a type-safe functional Forth. It is inspired by **Forth**, **Joy**, **H
 Table of Contents:
 
 - [What is Mirth?](https://github.com/mirth-lang/mirth/wiki/What-is-Mirth%3F) (stub)
-- Getting Started (TODO)
+- [Getting Started](https://github.com/mirth-lang/mirth/wiki/Getting-Started)
 - Working With The Stack (TODO)
 - Defining Words (TODO)
 - Types, Words, and Effects (TODO)
